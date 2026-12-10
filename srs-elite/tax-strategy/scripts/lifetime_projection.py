@@ -13,8 +13,11 @@ from dataclasses import dataclass
 # ----------------------------------------------------------------- assumptions
 REAL_RETURN      = 0.045     # 7% nominal less ~2.5% inflation
 WAGES            = 800_000   # real, flat; 7/12 in 2041 (retires 8/3)
-EMPLOYER_PRETAX  = 65_000    # 401(k) employer share landing pre-tax
-MBCBP            = 65_000    # from 2028, replaces taxable PRAP Cash
+EMPLOYER_PRETAX  = 64_800    # 18% x the $360K 401(a)(17) cap, into the PRAP
+MBCBP            = 75_000    # CBP from 2028: 18% x (comp - $360K) 401(a)(17) spill.
+                             # Mac Mini doc used $54,742 on a $664K comp figure; the
+                             # July 2026 pay advice annualizes to ~$800K -> ~$79K.
+                             # $75K is a deliberately conservative middle.
 ROTH_ADDS        = 39_000    # backdoor x2 + Roth catch-up + after-tax sweep
 PRETAX_START     = 1_661_000
 ROTH_START       = 17_674 + 85_038   # Roth IRA + after-tax sleeve swept in
@@ -77,7 +80,35 @@ def run(label, convert_working_years, conv_retire, conv_working=155_000,
             rows.append((year,age,pre,roth,conv,rmd))
     return label, lifetime_tax, converted, pre, roth, rows
 
+# --- RHA: closed to new money per the 2026-12-01 decision (100% CBP / 0% RHA)
+def rha_path(start=274_341, real_growth=0.045, med_cost_at_65=43_500,
+             med_real_infl=0.025, retire=2041):
+    # med_cost_at_65: a couple's Medicare premiums + upper-tier IRMAA + Medigap +
+    # dental/vision/OOP. ~$30K in 2026 dollars escalated 2.5%/yr REAL (medical
+    # inflation above general) over the 15 years to 2041 = ~$43.5K real at 65.
+    # An earlier pass here used $27,500 and wrongly showed the RHA lasting to 90;
+    # the Mac Mini model's age-77-84 range was the better estimate.
+    """RHA balance through retirement. Closed to new contributions.
+    Medical cost in 2026 real dollars, escalating ~2.5%/yr REAL (medical
+    inflation above general inflation)."""
+    bal = start
+    for y in range(2026, retire): bal *= 1+real_growth
+    out=[(retire, bal)]
+    cost = med_cost_at_65
+    y = retire
+    while bal > 0 and y < 2070:
+        y += 1
+        cost *= 1+med_real_infl
+        bal = bal*(1+real_growth) - cost
+        if y % 5 == 0 or bal <= 0: out.append((y, max(0,bal)))
+    return out, y
+
 print("ALL FIGURES IN 2026 REAL DOLLARS.  Estimates, not projections of fact.\n")
+path, exhausted = rha_path()
+print("RHA (closed to new money, 2026-12-01 decision) — covers Medicare/IRMAA/Medigap/OOP")
+print(f"  $274,341 today -> ${path[0][1]:,.0f} at retirement (2041)")
+print(f"  Runs dry about {exhausted}  (Ryan age {exhausted-1976}, Stacy age {exhausted-1971})")
+print(f"  -> medical from ~{exhausted} onward comes from IRA/Roth/RE income\n")
 scenarios=[
     run("A. No conversions until retirement (original plan)", False, 250_000),
     run("B. + convert in post-FL cost-seg working years", True, 250_000),

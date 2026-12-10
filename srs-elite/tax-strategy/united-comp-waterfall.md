@@ -6,7 +6,10 @@ updated: 2026-08-13
 
 # United Compensation Waterfall — Where the 18% Actually Goes
 
-**Summary**: United contributes **18% of Ryan's eligible compensation** to retirement, and it fills three buckets in a fixed order: the **PRAP/401(k)** to the §415(c) limit, then the **[[rha-retiree-health-account|RHA]]** until its cap (reached around **$420K of YTD gross**), then **PRAP Cash — taxable wages** for the rest of the year. At ~$800K gross that last bucket is roughly **$65K/year taxed at ~42%**, and it is **currently unavoidable**. The fix is already negotiated: the union and company have agreed to a **Market-Based Cash Balance Plan (MBCBP)** turning on **late 2027 or 2028**, and Ryan will elect the excess into it instead of cash. That single election is worth **~$8–9K/year in rate arbitrage alone**, plus pre-tax compounding on the whole amount — the largest remaining tax lever in the working years.
+> [!warning] SUPERSEDED 2026-12-10 — see [[united-cash-balance-plan]]
+> The ALPA CBP Guide (Dec 2026) shows **two separate spills with different destinations**, not one cascade: the **415(c) spill** (annual additions above $72,000) can only go to the **Active HRA/RHA**, while the **401(a)(17) spill** (18% × comp above the $360,000 pensionable cap) is the electable one that goes to the **CBP or the RHA**. The "PRAP Cash" on the July 2026 pay advice *is* the 401(a)(17) spill, paid as wages only because the CBP did not exist yet. **Ryan elected 100% CBP on 2026-12-01.** This note is kept for the pay-stub arithmetic; plan from the CBP note.
+
+**Summary**: United contributes **18% of eligible compensation**. Until the CBP existed, the portion blocked by the pensionable-comp cap was paid out as taxable **PRAP Cash** — ~$10,600 YTD by late July 2026, on track for roughly $65–79K for the year at ~42%. From the 2028 plan year that money goes to the **[[united-cash-balance-plan|Cash Balance Plan]]** pre-tax instead.
 **Source**: Ryan, 2026-08-13; corroborated by the July 2026 pay advice
 **Related**: [[schwab-portfolio-review-2026-07]] · [[rha-retiree-health-account]] · [[tax-mitigation-master-plan]] · [[roth-conversion-window]]
 

@@ -7,7 +7,7 @@ updated: 2026-08-13
 # Tax Strategy — Hub
 
 **Summary**: Map of content for the tax mitigation vault. Start with the master plan; the other notes are the depth behind its phases.
-**Profile**: MFJ · **Ryan** b. 8/3/1976 (50), United Flight Evaluator, W-2 **~$800K**, mandatory retirement 8/3/2041 · **Stacy** b. 2/17/1971 (55), **full-time real estate professional**, no earned income, no retirement accounts yet · **Colorado → Florida ~2030** · RMD age 75 for both
+**Profile**: MFJ · **Ryan** b. 8/3/1976 (50), United Flight Evaluator, W-2 **~$800K**, mandatory retirement 8/3/2041 · **Stacy** b. 2/17/1971 (55), **full-time real estate professional**, no earned income, no retirement accounts yet · **Colorado → Florida ~2030** · RMD age 75 for both · children **Tucker & Cooper**
 **Updated**: 2026-08-13
 
 ## Notes
@@ -19,13 +19,14 @@ updated: 2026-08-13
 | [[reps-real-estate-professional-status]] | Stacy's REPS: the two tests, the aggregation election, documentation, what it does and doesn't fix. | Before this year's log setup, and annually |
 | **[[roth-conversion-annual-protocol]]** | **The yearly decision engine** — how much to convert this year, with a runnable calculator. | **Every October** |
 | **[[strategy-review-2026-10]]** | **Full CPA/CFP-level audit** — lifetime projection, the FL-move math, structural gaps, corrected errors. | **Start here for the big picture** |
+| **[[united-cash-balance-plan]]** | **The CBP/RHA election** (100% CBP, 12/1/2026), the corrected spill waterfall, and the post-80 medical gap. Imported from the Mac Mini and reconciled. | **Now — December election** |
 | **[[2026-acquisitions-analysis]]** | The 3 properties (~$1.8M), the §461(l) cap, four outstanding verifications. | **Now — blocking** |
 | [[roth-conversion-window]] | The retirement-years window: 2042–2050, nine years, all Ryan's; IRMAA-vs-bracket math. | Phase 4–5 planning |
 | [[str-cost-segregation-playbook]] | The deduction engine: cost seg, bonus depreciation, the four loss limitations, the STR fallback door. | Before any acquisition |
 | [[stacy-rep-tracking-audit-2026]] | **Deep-dive audit of the REP hour tracking system** — what's broken, what's at risk, the fix list. | **Now — active findings** |
 | [[rha-retiree-health-account]] | Ryan's RHA ($260,893 → $350K+ by end 2027) — retirement healthcare pre-funding and the HSA-eligibility question. | Benefits questions this month |
 | [[schwab-portfolio-review-2026-07]] | Ryan's Schwab accounts + United pay decoded — balances, concentration, action list. | **Now — active** |
-| [[united-comp-waterfall]] | Where the 18% goes: PRAP → RHA → PRAP Cash, and the **MBCBP election (2027–28)** worth ~$9K/yr. | Before open enrollment; 2027 |
+| [[united-comp-waterfall]] | ~~Pay-stub waterfall~~ — **superseded** by [[united-cash-balance-plan]]; kept for the July 2026 arithmetic. | Reference only |
 | [[key-figures-2026]] | Every dollar figure the plan depends on. | **Refresh each November** |
 | [[retirement-tax-rules-primer]] | The captured "8 retirement tax rules" post, corrected and extended. | Background reference |
 

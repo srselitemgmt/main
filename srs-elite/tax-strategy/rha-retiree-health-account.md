@@ -6,7 +6,10 @@ updated: 2026-08-13
 
 # Retiree Health Account (RHA) — Retirement Healthcare Is Largely Pre-Funded
 
-**Summary**: Ryan's employer-funded Retiree Health Account holds **$260,893**, with an active Health Reimbursement Account of **$27,736** converting into it later this year — **>$300K by early 2027, >$350K by end of 2027**. Straight-line, that trajectory puts the RHA in the **high six figures to ~$1M+ by retirement in 2041**, which likely covers both spouses' Medicare premiums, IRMAA surcharges, and out-of-pocket care for life — **tax-free**. This changes the healthcare-funding picture in the plan (the money side of IRMAA is cushioned) without changing the conversion math (an IRMAA dollar avoided is still an RHA dollar preserved).
+> [!warning] UPDATED 2026-12-10 — the RHA is now CLOSED to new money
+> Ryan elected **100% of the 401(a)(17) spill → CBP, 0% → RHA** on 2026-12-01, and the execution rules hold the 415(c) spill at $0. So the RHA receives essentially nothing from here on. The ">$1M by 2041" trajectory below **no longer applies.** See [[united-cash-balance-plan]].
+
+**Summary**: Ryan's employer-funded Retiree Health Account holds **$274,341** (actual, 12/1/2026) and is **closed to new contributions by election**. At 4.5% real growth it reaches **~$531,000 at retirement in 2041** and — against a couple's Medicare + upper-tier IRMAA + Medigap + out-of-pocket cost of roughly $30K in today's dollars, escalating above general inflation — **runs dry around Ryan age 80 (2056)**. From there, roughly **$782,000 of real medical costs come from the IRA**, needing about **$1.09M of pre-tax withdrawals**. That is the price of the control/heirs decision, and it is quantified in [[united-cash-balance-plan#4. The consequence the source didn't price: the post-80 medical gap]].
 **Facts supplied**: 2026-08-13 · balances as stated by Ryan
 **Verify with benefits/plan documents**: items marked ⚠️
 **Related**: [[household-timeline]] · [[tax-mitigation-master-plan]] · [[roth-conversion-window]] · [[key-figures-2026]]
@@ -25,10 +28,9 @@ An employer-funded retiree health account (typically a VEBA-based HRA for airlin
 
 | Date | Balance |
 |---|---|
-| Today (8/2026) | **$260,893** + $27,736 HRA converting this year |
-| Early 2027 | **>$300,000** |
-| End 2027 | **>$350,000** |
-| Retirement 8/2041 (straight-line ~$45K/yr growth+contributions, unverified ⚠️) | **plausibly $900K–$1.2M** |
+| 12/1/2026 (actual) | **$274,341** |
+| Retirement 8/2041, 4.5% real, **no new contributions** | **~$531,000** |
+| Exhausted | **~2056 — Ryan 80, Stacy 85** |
 
 Even the conservative end covers a couple's realistic lifetime Medicare costs: base premiums + tier-3 IRMAA for two people run ~$14K/year in 2026 terms ([[key-figures-2026#Medicare IRMAA — 2026 premiums (based on 2024 MAGI)]]); 25 years of that plus out-of-pocket is roughly $400–600K.
 
